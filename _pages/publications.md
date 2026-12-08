@@ -23,10 +23,6 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 
 <li><b>Choo, S.</b>, et al. (under review). TII — Anomalous sound detection.</li>
 
-<li>Kim, J., <b>Choo, S.</b> (in preparation). Dynamic Concept-Based Masking Framework for Anomalous Sound Detection.</li>
-
-<li>Jin, H., <b>Choo, S.</b> (in preparation). Quantized PEFT Framework with Bit-First Allocation and Adaptive Rank</li>
-
 </ol>
 
 ---
@@ -100,6 +96,10 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 ### Domestic Conferences
 
 <ol reversed>
+<li>Lee, D., & <b>Choo, S.</b> (2026). Noise-aware federated learning framework for anomalous sound detection. <i>Proceedings of the Korean Institute of Industrial Engineers Fall Conference</i>.</li>
+
+<li>Kim, J., & <b>Choo, S.</b> (2026). Dynamic concept-based masking framework for anomalous sound detection. <i>Proceedings of the Korean Institute of Industrial Engineers Fall Conference</i>.</li>
+
 <li>Koo, B., & <b>Choo, S.</b> (2026). Fairness-aware reasoning framework for social bias mitigation with RBD. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
 
 <li>Lee, D., & <b>Choo, S.</b> (2026). Similarity-aware directional alignment framework for mitigating client drift in federated learning. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
