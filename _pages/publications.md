@@ -21,8 +21,6 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 
 <li><b>Choo, S.*</b>, Son, Y.*, Kim, W. (under review). Which Speech Channel Matters for Which User State? Explainable Acoustic-Linguistic Fusion in Human-Robot Collaboration. (*Co-first authors)</li>
 
-<li>Lee, D., <b>Choo, S.</b> (under review). Federated Learning Framework with Similarity-Aware Directional Alignment for Motor Imagery Brain-Computer Interfaces.</li>
-
 <li><b>Choo, S.</b>, et al. (under review). TII — Anomalous sound detection.</li>
 
 <li>Kim, J., <b>Choo, S.</b> (in preparation). Dynamic Concept-Based Masking Framework for Anomalous Sound Detection.</li>
@@ -35,8 +33,10 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 
 ## Peer-Reviewed Journal Articles
 
+### International Journals
+
 <ol reversed>
-<li>Kim, W., & <b>Choo, S.</b> (in press). Screening distillation data for subliminal learning before training: A gradient direction consistency test without the teacher. <i>Knowledge-Based Systems</i>.</li>
+<li>Kim, W., & <b>Choo, S.</b> (2027). Screening distillation data for subliminal learning before training: A gradient direction consistency test without the teacher. <i>Knowledge-Based Systems</i>, <i>357</i>, 117437.</li>
 
 <li>Lee, E.*, <b>Choo, S.*</b>, Maguire, D., et al. (2026). Comparing machine and deep learning models for pediatric anxiety classification using structured EHRs and area-based measures of health data. <i>PLOS One</i>, <i>21</i>(5), e0324673. (*Co-first authors)</li>
 
@@ -63,6 +63,12 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 <li>Kim, W., Jin, B., <b>Choo, S.</b>, Nam, C. S., & Yun, M. H. (2019). Designing of smart chair for monitoring of sitting posture using convolutional neural networks. <i>Data Technologies and Applications</i>, <i>53</i>(2), 142–155.</li>
 
 <li><b>Choo, S.</b>, & Lee, H. (2018). Learning framework of multimodal Gaussian–Bernoulli RBM. <i>Neurocomputing</i>, <i>275</i>, 1813–1822.</li>
+</ol>
+
+### Domestic Journals
+
+<ol reversed>
+<li>Lee, D., & <b>Choo, S.</b> (in press). Federated learning framework with similarity-aware directional alignment for motor imagery brain-computer interfaces. <i>Journal of Korean Institute of Intelligent Systems</i>.</li>
 
 <li><b>Choo, S.</b>, & Lee, H. (2016). Bayesian network learning framework for data analysis. <i>Journal of Korean Institute of Intelligent Systems</i>, <i>26</i>(6), 335–342.</li>
 </ol>
@@ -71,21 +77,9 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 
 ## Conference Proceedings
 
+### International Conferences
+
 <ol reversed>
-<li><b>Choo, S.</b>, Nam C. S. (accepted). Machine learning generalization under small data: Batch size effects in EEG CNN models. <i>Proceedings of the International Conference on Emerging Intelligent Technologies and Systems (EITS)</i>.</li>
-
-<li>Koo, B., & <b>Choo, S.</b> (2026). Fairness-aware reasoning framework for social bias mitigation with RBD. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
-
-<li>Lee, D., & <b>Choo, S.</b> (2026). Similarity-aware directional alignment framework for mitigating client drift in federated learning. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
-
-<li>Jin, H., & <b>Choo, S.</b> (2026). Quantized PEFT framework with bit-first allocation and adaptive rank. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
-
-<li><b>Choo, S.</b> (2025). Brain-computer interface: From centralized learning to federated learning and beyond. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
-
-<li>Jang, J., Choi, J., & <b>Choo, S.</b> (2025). Sentiment analysis for recommender system enhancement. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
-
-<li>Kim, S., Choi, J., & <b>Choo, S.</b> (2025). Data selection optimization for recommendation systems. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
-
 <li><b>Choo, S.</b>, Shivanna, A., Goether, I., Santel, D., Pestian, J., Glauser, T., & Agasthya, G. (2023). Pediatric anxiety prediction models. <i>Artificial Intelligence Expo, Oak Ridge National Laboratory</i>.</li>
 
 <li>Park, H., Park, D., Kim, S., <b>Choo, S.</b>, Nam, C. S., Lee, S., & Jung, J. (2023). CNN explanation using influence functions for EEG analysis. <i>Proceedings of the IEEE International Conference on Systems, Man, and Cybernetics (SMC)</i>, 4436–4440.</li>
@@ -101,6 +95,22 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 <li><b>Choo, S.</b>, Sanders, N., Kim, N., Kim, W., & Nam, C. S. (2019). Detecting human trust calibration in automation: A deep learning approach. <i>Proceedings of the Human Factors and Ergonomics Society Annual Meeting</i>, <i>63</i>, 88–90.</li>
 
 <li>Sanders, N., <b>Choo, S.</b>, Kim, N., & Nam, C. S. (2019). Neural correlates of trust during automation. <i>Proceedings of the Human Factors and Ergonomics Society Annual Meeting</i>, <i>63</i>, 83–87.</li>
+</ol>
+
+### Domestic Conferences
+
+<ol reversed>
+<li>Koo, B., & <b>Choo, S.</b> (2026). Fairness-aware reasoning framework for social bias mitigation with RBD. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
+
+<li>Lee, D., & <b>Choo, S.</b> (2026). Similarity-aware directional alignment framework for mitigating client drift in federated learning. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
+
+<li>Jin, H., & <b>Choo, S.</b> (2026). Quantized PEFT framework with bit-first allocation and adaptive rank. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
+
+<li><b>Choo, S.</b> (2025). Brain-computer interface: From centralized learning to federated learning and beyond. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
+
+<li>Jang, J., Choi, J., & <b>Choo, S.</b> (2025). Sentiment analysis for recommender system enhancement. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
+
+<li>Kim, S., Choi, J., & <b>Choo, S.</b> (2025). Data selection optimization for recommendation systems. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
 </ol>
 
 ---
