@@ -20,7 +20,7 @@ permalink: /professor/
   Kumoh National Institute of Technology (kit)
   </p>
   <p>
-  Office: Global 630<br>
+  Office: Global 613<br>
   Phone: +82-54-478-7658<br>
   Email: <a href="mailto:schoo@kumoh.ac.kr">schoo@kumoh.ac.kr</a><br>
   <a href="https://scholar.google.com/citations?user=NNfc9ZEAAAAJ&hl=en&oi=ao" target="_blank">Google Scholar</a> · <a href="https://www.linkedin.com/in/sanghyun-choo-22b66516b/" target="_blank">LinkedIn</a>
