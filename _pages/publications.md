@@ -40,7 +40,7 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 
 <li>Lee, E. W.*, <b>Choo, S.*</b>, Maguire, D., Shivanna, A., Santel, D., Bhatnagar, S., Goethert, I., Patterson, K., Gholap, J., Hanson, H. A., Chandrashekar, M., Ammerman, R. T., Pestian, J. P., Glauser, T., Brokamp, C., Strawn, J. R., Kapadia, A. J.†, & Agasthya, G. (2026). Comparing machine and deep learning models for pediatric anxiety classification using structured EHRs and area-based measures of health data. <i>PLOS One</i>, <i>21</i>(5), e0324673.</li>
 
-<li>Ive, J., Bondaronek, P., Yadav, V., Santel, D., Glauser, T., Strawn, J. R., Agasthya, G., Tschida, J., <b>Choo, S.</b>, Chandrashekar, M., Kapadia, A. J., & Pestian, J.† (2026). A data-centric approach to detecting and mitigating demographic bias in pediatric mental health text. <i>Communications Medicine</i>, <i>6</i>, 221.</li>
+<li>Ive, J., Bondaronek, P., Yadav, V., Santel, D., Glauser, T., Strawn, J. R., Agasthya, G., Tschida, J., <b>Choo, S.</b>, Chandrashekar, M., Kapadia, A. J., & Pestian, J. P.† (2026). A data-centric approach to detecting and mitigating demographic bias in pediatric mental health text. <i>Communications Medicine</i>, <i>6</i>, 221.</li>
 
 <li><b>Choo, S.</b>, Park, H., Jung, J., Flores, K., & Nam, C. S.† (2024). Improving classification performance of motor imagery BCI through EEG data augmentation with conditional generative adversarial networks. <i>Neural Networks</i>, <i>180</i>, 106665.</li>
 
@@ -80,7 +80,7 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 ### International Conferences
 
 <ol reversed>
-<li><b>Choo, S.</b>, Shivanna, A., Goether, I., Santel, D., Pestian, J., Glauser, T., & Agasthya, G. (2023). Pediatric anxiety prediction models. <i>Artificial Intelligence Expo, Oak Ridge National Laboratory</i>.</li>
+<li><b>Choo, S.</b>, Shivanna, A., Goethert, I., Santel, D., Pestian, J. P., Glauser, T., & Agasthya, G. (2023). Pediatric anxiety prediction models. <i>Artificial Intelligence Expo, Oak Ridge National Laboratory</i>.</li>
 
 <li>Park, H., Park, D., Kim, S., <b>Choo, S.</b>, Nam, C. S., Lee, S., & Jung, J. (2023). CNN explanation using influence functions for EEG analysis. <i>Proceedings of the IEEE International Conference on Systems, Man, and Cybernetics (SMC)</i>, 4436–4440.</li>
 
