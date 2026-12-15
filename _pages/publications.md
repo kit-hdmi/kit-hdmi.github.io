@@ -13,8 +13,6 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 ## Working Papers
 
 <ol reversed>
-<li><b>Choo, S.</b>, Kim, W. (under revision). Two Mechanisms of Self-Compensation in Autonomous Vehicle Trust: Driver Behaviors and the Hierarchical Trustworthiness Layer.</li>
-
 <li><b>Choo, S.</b> (under review). Score Normalization Is Not Enough: Band-Wise Whitening for Domain-Generalized Anomalous Sound Detection.</li>
 
 <li>Kim, W., <b>Choo, S.</b> (under review). Evaluating Multimodal Self-Report Prediction in Human-Robot Collaboration: Personal History and Within-Worker Variation.</li>
@@ -34,6 +32,8 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 ### International Journals
 
 <ol reversed>
+<li><b>Choo, S.</b>, & Kim, W. (in press). From everyday driving behavior to autonomous vehicle trust: A three-level hierarchical trustworthiness model. <i>Transportation Research Record</i>.</li>
+
 <li>Kim, W., & <b>Choo, S.</b> (2027). Screening distillation data for subliminal learning before training: A gradient direction consistency test without the teacher. <i>Knowledge-Based Systems</i>, <i>357</i>, 117437.</li>
 
 <li>Lee, E.*, <b>Choo, S.*</b>, Maguire, D., et al. (2026). Comparing machine and deep learning models for pediatric anxiety classification using structured EHRs and area-based measures of health data. <i>PLOS One</i>, <i>21</i>(5), e0324673. (*Co-first authors)</li>
