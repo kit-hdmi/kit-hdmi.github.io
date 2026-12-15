@@ -10,18 +10,20 @@ permalink: /publications/
 
 For a complete and up-to-date list, please visit [Google Scholar](https://scholar.google.com/citations?user=NNfc9ZEAAAAJ&hl=en&oi=ao){:target="_blank"}.
 
+<p class="text-muted"><small>* Equal contribution &nbsp;&middot;&nbsp; &dagger; Corresponding author &nbsp;&middot;&nbsp; Student authors <u>underlined</u></small></p>
+
 ## Working Papers
 
 <ol reversed>
-<li><b>Choo, S.</b> (under review). Score Normalization Is Not Enough: Band-Wise Whitening for Domain-Generalized Anomalous Sound Detection.</li>
+<li><b>Choo, S.†</b> (under review). Score Normalization Is Not Enough: Band-Wise Whitening for Domain-Generalized Anomalous Sound Detection.</li>
 
-<li>Kim, W., <b>Choo, S.</b> (under review). Evaluating Multimodal Self-Report Prediction in Human-Robot Collaboration: Personal History and Within-Worker Variation.</li>
+<li>Kim, W., <b>Choo, S.†</b> (under review). Evaluating Multimodal Self-Report Prediction in Human-Robot Collaboration: Personal History and Within-Worker Variation.</li>
 
-<li><b>Choo, S.*</b>, Son, Y.*, Kim, W. (under review). Which Speech Channel Matters for Which User State? Explainable Acoustic-Linguistic Fusion in Human-Robot Collaboration. (*Co-first authors)</li>
+<li><b>Choo, S.*</b>, Son, Y.*, Kim, W.† (under review). Which Speech Channel Matters for Which User State? Explainable Acoustic-Linguistic Fusion in Human-Robot Collaboration.</li>
 
-<li><b>Choo, S.</b>, et al. (under review). TII — Anomalous sound detection.</li>
+<li><b>Choo, S.†</b>, et al. (under review). TII — Anomalous sound detection.</li>
 
-<li><b>Choo, S.</b> (in preparation). Pre-Training Screens for Subliminal Learning Under Adaptive Attack: Selection–Dilution Evasion and a Declared-Recipe Conformity Test.</li>
+<li><b>Choo, S.†</b> (in preparation). Pre-Training Screens for Subliminal Learning Under Adaptive Attack: Selection–Dilution Evasion and a Declared-Recipe Conformity Test.</li>
 
 </ol>
 
@@ -32,43 +34,43 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 ### International Journals
 
 <ol reversed>
-<li><b>Choo, S.</b>, & Kim, W. (in press). From everyday driving behavior to autonomous vehicle trust: A three-level hierarchical trustworthiness model. <i>Transportation Research Record</i>.</li>
+<li><b>Choo, S.</b>, & Kim, W.† (in press). From everyday driving behavior to autonomous vehicle trust: A three-level hierarchical trustworthiness model. <i>Transportation Research Record</i>.</li>
 
-<li>Kim, W., & <b>Choo, S.</b> (2027). Screening distillation data for subliminal learning before training: A gradient direction consistency test without the teacher. <i>Knowledge-Based Systems</i>, <i>357</i>, 117437.</li>
+<li>Kim, W., & <b>Choo, S.†</b> (2027). Screening distillation data for subliminal learning before training: A gradient direction consistency test without the teacher. <i>Knowledge-Based Systems</i>, <i>357</i>, 117437.</li>
 
-<li>Lee, E.*, <b>Choo, S.*</b>, Maguire, D., et al. (2026). Comparing machine and deep learning models for pediatric anxiety classification using structured EHRs and area-based measures of health data. <i>PLOS One</i>, <i>21</i>(5), e0324673. (*Co-first authors)</li>
+<li>Lee, E. W.*, <b>Choo, S.*</b>, Maguire, D., Shivanna, A., Santel, D., Bhatnagar, S., Goethert, I., Patterson, K., Gholap, J., Hanson, H. A., Chandrashekar, M., Ammerman, R. T., Pestian, J. P., Glauser, T., Brokamp, C., Strawn, J. R., Kapadia, A. J.†, & Agasthya, G. (2026). Comparing machine and deep learning models for pediatric anxiety classification using structured EHRs and area-based measures of health data. <i>PLOS One</i>, <i>21</i>(5), e0324673.</li>
 
-<li>Ive, J., Bondaronek, P., Yadav, V., Santel, D., Glauser, T., Strawn, J. R., Agasthya, G., Tschida, J., <b>Choo, S.</b>, Chandrashekar, M., Kapadia, A. J., & Pestian, J. (2026). A data-centric approach to detecting and mitigating demographic bias in pediatric mental health text. <i>Communications Medicine</i>, <i>6</i>, 221.</li>
+<li>Ive, J., Bondaronek, P., Yadav, V., Santel, D., Glauser, T., Strawn, J. R., Agasthya, G., Tschida, J., <b>Choo, S.</b>, Chandrashekar, M., Kapadia, A. J., & Pestian, J.† (2026). A data-centric approach to detecting and mitigating demographic bias in pediatric mental health text. <i>Communications Medicine</i>, <i>6</i>, 221.</li>
 
-<li><b>Choo, S.</b>, Park, H., Jung, J., Flores, K., & Nam, C. S. (2024). Improving classification performance of motor imagery BCI through EEG data augmentation with conditional generative adversarial networks. <i>Neural Networks</i>, <i>180</i>, 106665.</li>
+<li><b>Choo, S.</b>, Park, H., Jung, J., Flores, K., & Nam, C. S.† (2024). Improving classification performance of motor imagery BCI through EEG data augmentation with conditional generative adversarial networks. <i>Neural Networks</i>, <i>180</i>, 106665.</li>
 
-<li>Park, D., Park, H., Kim, S., <b>Choo, S.</b>, Nam, C. S., Lee, S., & Jung, J. (2023). Spatio-temporal explanation of 3D-EEGNet for brain-computer interface. <i>IEEE Transactions on Neural Systems and Rehabilitation Engineering</i>, <i>31</i>, 4504–4513.</li>
+<li>Park, D., Park, H., Kim, S., <b>Choo, S.</b>, Nam, C. S., Lee, S., & Jung, J.† (2023). Spatio-temporal explanation of 3D-EEGNet for brain-computer interface. <i>IEEE Transactions on Neural Systems and Rehabilitation Engineering</i>, <i>31</i>, 4504–4513.</li>
 
-<li><b>Choo, S.</b>, Park, H., Kim, S., Park, D., Jung, J. Y., Lee, S., & Nam, C. S. (2023). Multi-task deep learning for simultaneous emotion and context recognition from EEG. <i>Expert Systems with Applications</i>, <i>227</i>, 120348.</li>
+<li><b>Choo, S.</b>, Park, H., Kim, S., Park, D., Jung, J. Y., Lee, S., & Nam, C. S.† (2023). Multi-task deep learning for simultaneous emotion and context recognition from EEG. <i>Expert Systems with Applications</i>, <i>227</i>, 120348.</li>
 
-<li><b>Choo, S.</b>, & Kim, W. (2023). A study on the evaluation of tokenizer performance in natural language processing. <i>Applied Artificial Intelligence</i>, <i>37</i>(1), 2175112.</li>
+<li><b>Choo, S.</b>, & Kim, W.† (2023). A study on the evaluation of tokenizer performance in natural language processing. <i>Applied Artificial Intelligence</i>, <i>37</i>(1), 2175112.</li>
 
-<li>Kim, S., <b>Choo, S.</b>, Park, D., Park, H., Nam, C. S., Jung, J. Y., & Lee, S. (2023). Designing an XAI interface for BCI experts: A contextual design for explainability. <i>International Journal of Human-Computer Studies</i>, <i>174</i>, 103009.</li>
+<li>Kim, S., <b>Choo, S.</b>, Park, D., Park, H., Nam, C. S., Jung, J. Y., & Lee, S.† (2023). Designing an XAI interface for BCI experts: A contextual design for explainability. <i>International Journal of Human-Computer Studies</i>, <i>174</i>, 103009.</li>
 
-<li><b>Choo, S.</b>, & Nam, C. S. (2022). Detecting human trust calibration in automation: A deep learning approach. <i>IEEE Transactions on Human-Machine Systems</i>, <i>52</i>(4), 774–783.</li>
+<li><b>Choo, S.</b>, & Nam, C. S.† (2022). Detecting human trust calibration in automation: A deep learning approach. <i>IEEE Transactions on Human-Machine Systems</i>, <i>52</i>(4), 774–783.</li>
 
-<li>Pugh, Z., <b>Choo, S.</b>, Leshin, J., Lindquist, K., & Nam, C. S. (2022). Emotion depends on context, culture, and their interaction: Evidence from effective connectivity. <i>Social Cognitive and Affective Neuroscience</i>, <i>17</i>(2), 206–217.</li>
+<li>Pugh, Z., <b>Choo, S.</b>, Leshin, J., Lindquist, K., & Nam, C. S.† (2022). Emotion depends on context, culture, and their interaction: Evidence from effective connectivity. <i>Social Cognitive and Affective Neuroscience</i>, <i>17</i>(2), 206–217.</li>
 
-<li>Huang, J., <b>Choo, S.</b>, Pugh, Z. H., & Nam, C. S. (2022). Evaluating effective connectivity of trust in human-automation interaction: A dynamic causal modeling approach. <i>Human Factors</i>, <i>64</i>(6), 1051–1069.</li>
+<li>Huang, J., <b>Choo, S.</b>, Pugh, Z. H., & Nam, C. S.† (2022). Evaluating effective connectivity of trust in human-automation interaction: A dynamic causal modeling approach. <i>Human Factors</i>, <i>64</i>(6), 1051–1069.</li>
 
-<li>Nam, C. S., <b>Choo, S.</b>, Huang, J., & Park, J. (2020). Brain-to-brain neural synchrony during social interactions: A systematic review on hyperscanning studies. <i>Applied Sciences</i>, <i>10</i>(19), 6669.</li>
+<li>Nam, C. S., <b>Choo, S.</b>, Huang, J., & Park, J.† (2020). Brain-to-brain neural synchrony during social interactions: A systematic review on hyperscanning studies. <i>Applied Sciences</i>, <i>10</i>(19), 6669.</li>
 
-<li>Kim, W., Jin, B., <b>Choo, S.</b>, Nam, C. S., & Yun, M. H. (2019). Designing of smart chair for monitoring of sitting posture using convolutional neural networks. <i>Data Technologies and Applications</i>, <i>53</i>(2), 142–155.</li>
+<li>Kim, W., Jin, B., <b>Choo, S.</b>, Nam, C. S., & Yun, M. H.† (2019). Designing of smart chair for monitoring of sitting posture using convolutional neural networks. <i>Data Technologies and Applications</i>, <i>53</i>(2), 142–155.</li>
 
-<li><b>Choo, S.</b>, & Lee, H. (2018). Learning framework of multimodal Gaussian–Bernoulli RBM. <i>Neurocomputing</i>, <i>275</i>, 1813–1822.</li>
+<li><b>Choo, S.</b>, & Lee, H.† (2018). Learning framework of multimodal Gaussian–Bernoulli RBM. <i>Neurocomputing</i>, <i>275</i>, 1813–1822.</li>
 </ol>
 
 ### Domestic Journals
 
 <ol reversed>
-<li>Lee, D., & <b>Choo, S.</b> (in press). Federated learning framework with similarity-aware directional alignment for motor imagery brain-computer interfaces. <i>Journal of Korean Institute of Intelligent Systems</i>.</li>
+<li><u>Lee, D.</u>, & <b>Choo, S.†</b> (in press). Federated learning framework with similarity-aware directional alignment for motor imagery brain-computer interfaces. <i>Journal of Korean Institute of Intelligent Systems</i>.</li>
 
-<li><b>Choo, S.</b>, & Lee, H. (2016). Bayesian network learning framework for data analysis. <i>Journal of Korean Institute of Intelligent Systems</i>, <i>26</i>(6), 335–342.</li>
+<li><b>Choo, S.</b>, & Lee, H.† (2016). Bayesian network learning framework for data analysis. <i>Journal of Korean Institute of Intelligent Systems</i>, <i>26</i>(6), 335–342.</li>
 </ol>
 
 ---
@@ -98,21 +100,21 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 ### Domestic Conferences
 
 <ol reversed>
-<li>Lee, D., & <b>Choo, S.</b> (2026). Noise-aware federated learning framework for anomalous sound detection. <i>Proceedings of the Korean Institute of Industrial Engineers Fall Conference</i>.</li>
+<li><u>Lee, D.</u>, & <b>Choo, S.</b> (2026). Noise-aware federated learning framework for anomalous sound detection. <i>Proceedings of the Korean Institute of Industrial Engineers Fall Conference</i>.</li>
 
-<li>Kim, J., & <b>Choo, S.</b> (2026). Dynamic concept-based masking framework for anomalous sound detection. <i>Proceedings of the Korean Institute of Industrial Engineers Fall Conference</i>.</li>
+<li><u>Kim, J.</u>, & <b>Choo, S.</b> (2026). Dynamic concept-based masking framework for anomalous sound detection. <i>Proceedings of the Korean Institute of Industrial Engineers Fall Conference</i>.</li>
 
-<li>Koo, B., & <b>Choo, S.</b> (2026). Fairness-aware reasoning framework for social bias mitigation with RBD. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
+<li><u>Koo, B.</u>, & <b>Choo, S.</b> (2026). Fairness-aware reasoning framework for social bias mitigation with RBD. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
 
-<li>Lee, D., & <b>Choo, S.</b> (2026). Similarity-aware directional alignment framework for mitigating client drift in federated learning. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
+<li><u>Lee, D.</u>, & <b>Choo, S.</b> (2026). Similarity-aware directional alignment framework for mitigating client drift in federated learning. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
 
-<li>Jin, H., & <b>Choo, S.</b> (2026). Quantized PEFT framework with bit-first allocation and adaptive rank. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
+<li><u>Jin, H.</u>, & <b>Choo, S.</b> (2026). Quantized PEFT framework with bit-first allocation and adaptive rank. <i>Proceedings of the Korean Institute of Industrial Engineers Spring Conference</i>.</li>
 
 <li><b>Choo, S.</b> (2025). Brain-computer interface: From centralized learning to federated learning and beyond. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
 
-<li>Jang, J., Choi, J., & <b>Choo, S.</b> (2025). Sentiment analysis for recommender system enhancement. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
+<li><u>Jang, J.</u>, <u>Choi, J.</u>, & <b>Choo, S.</b> (2025). Sentiment analysis for recommender system enhancement. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
 
-<li>Kim, S., Choi, J., & <b>Choo, S.</b> (2025). Data selection optimization for recommendation systems. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
+<li><u>Kim, S.</u>, <u>Choi, J.</u>, & <b>Choo, S.</b> (2025). Data selection optimization for recommendation systems. <i>Proceedings of the Korean Institute of Intelligent Systems Conference</i>.</li>
 </ol>
 
 ---
