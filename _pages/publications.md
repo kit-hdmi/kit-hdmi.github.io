@@ -25,6 +25,8 @@ For a complete and up-to-date list, please visit [Google Scholar](https://schola
 
 <li><b>Choo, S.†</b> (in preparation). Pre-Training Screens for Subliminal Learning Under Adaptive Attack: Selection–Dilution Evasion and a Declared-Recipe Conformity Test.</li>
 
+<li><b>Choo, S.†</b> (in preparation). TII — Continual test-time adaptation.</li>
+
 </ol>
 
 ---
